@@ -1,0 +1,57 @@
+state,state_code,pvi,elasticity,third_party,votes,region
+Alabama,al,15,0.83,0.69,9,south
+Alaska,ak,8,1.22,0,3,mountain
+Arizona,az,2,1.07,1.07,11,southwest
+Arkansas,ar,16,1.02,1.27,6,south
+California,ca,-13,1,1.17,54,pacific
+Colorado,co,-4,1.09,1.48,10,mountain
+Connecticut,ct,-7,1.1,0.81,7,northeast
+Delaware,de,-7,0.86,0.85,3,northeast
+Florida,fl,3,1.02,0.52,30,southeast
+Georgia,ga,3,0.9,0.66,16,southeast
+Hawaii,hi,-14,1.23,1.22,4,pacific
+Idaho,id,18,1.1,1.99,4,mountain
+Illinois,il,-7,0.98,0.99,19,rust_belt
+Indiana,in,11,1,1,11,rust_belt
+Iowa,ia,6,1.02,1.17,6,rust_belt
+Kansas,ks,10,1.03,1.27,6,plains
+Kentucky,ky,16,0.95,0.89,8,south
+Louisiana,la,12,0.92,0.76,8,texish
+Maine ,me,-2,1.14,0,2,new_england
+Maryland,md,-14,0.87,1.18,10,northeast
+Massachusetts,ma,-15,1.14,1.23,11,new_england
+Michigan,mi,1,1.03,0.87,15,rust_belt
+Minnesota,mn,-1,1,1.38,10,rust_belt
+Mississippi,ms,11,0.85,0.53,6,south
+Missouri,mo,10,0.94,0.53,10,south
+Montana,mt,11,0.96,0.93,4,mountain
+Nebraska,ne,13,1.03,1.36,2,plains
+Nevada,nv,1,1.06,1.19,6,southwest
+New Hampshire,nh,-1,1.21,1.08,4,new_england
+New Jersey,nj,-6,1.01,0.62,14,northeast
+New Mexico,nm,-3,1.08,1.62,5,southwest
+New York,ny,-10,0.97,0.77,28,northeast
+North Carolina,nc,3,0.93,0.75,16,southeast
+North Dakota,nd,20,1.09,1.69,3,plains
+Ohio,oh,6,1.02,0.82,17,rust_belt
+Oklahoma,ok,20,0.96,1.13,7,texish
+Oregon,or,-6,0.98,1.81,8,pacific
+Pennsylvania,pa,2,0.99,0.77,19,rust_belt
+Rhode Island,ri,-8,1.29,1.13,4,northeast
+South Carolina,sc,8,0.96,0.77,9,southeast
+South Dakota,sd,16,1.03,1.3,3,plains
+Tennessee,tn,14,0.94,0.91,11,south
+Texas,tx,5,1.01,0.79,40,texish
+Utah,ut,13,1.11,2.28,6,mountain
+Vermont,vt,-16,1.15,2.01,3,new_england
+Virginia,va,-3,0.94,1.02,13,southeast
+Washington,wa,-8,1.06,1.81,12,pacific
+West Virginia,wv,22,1.04,0.9,4,south
+Wisconsin,wi,2,1.05,1.02,10,rust_belt
+Wyoming,wy,25,1.08,1.82,3,mountain
+District of Columbia,dc,-80,0.62,1.14,3,northeast
+ME-01,me01,-9,1.25,0,1,new_england
+ME-02,me02,6,1.09,0,1,new_england
+NE-01,ne01,9,0.97,1.51,1,plains
+NE-02,ne02,0,1.06,1.39,1,plains
+NE-03,ne03,29,1.03,1.18,1,plains

@@ -1,0 +1,4 @@
+pollster,date,sample,trump,biden,kennedy,stein,west,days_left,grade_weight,house_effect,sample_weight,trump_corrected,biden_corrected
+Emerson College,06/18/24,1000,42,41,6,1,1,140,80,-1.514671983,31.622776601683793,41.2426640085,41.7573359915
+McLaughlin & Associates,06/11/24,600,41,37,7,2,2,147,15,-4.939213039,24.49489742783178,38.5303934805,39.4696065195
+McLaughlin & Associates,05/01/24,600,40,40,9,1,1,188,15,-4.939213039,24.49489742783178,37.5303934805,42.4696065195

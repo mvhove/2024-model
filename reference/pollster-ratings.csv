@@ -1,0 +1,518 @@
+pollster,538grade,house_effect,grade_weight
+Siena College,A,-0.767896857,90
+AtlasIntel,A,-1.850977993,90
+ABC News/The Washington Post,A,1.027951049,90
+Cygnal,A,-0.464191141,90
+Beacon Research/Shaw & Co. Research,A,0.909194876,90
+Marist College,A,0.311369631,90
+Monmouth University,A,-0.038892698,90
+Landmark Communications,A,-1.704174232,90
+TIPP Insights,A-,-1.910614614,80
+Emerson College,A-,-1.514671983,80
+University of Massachusetts Lowell Center for Public Opinion,A-,0.229195168,80
+CBS News/The New York Times,A-,1.569157877,80
+Suffolk University,A-,1.584304806,80
+Mason-Dixon Polling & Strategy,A-,-1.121649645,80
+Public Policy Polling,A-,1.053586517,80
+Quinnipiac University,A-,0.516270859,80
+Muhlenberg College,A-,0.333829713,80
+Marquette University Law School,A/B,-0.199839756,75
+MassINC Polling Group,A/B,-1.995397342,75
+The Washington Post/George Mason University Schar School of Policy and Government,A/B,1.381904333,75
+University of North Florida Public Opinion Research Lab,A/B,0.027225495,75
+Alaska Survey Research,A/B,3.049791588,75
+Public Policy Institute of California,A/B,-1.467762864,75
+Stockton University,A/B,0.904523804,75
+Field Research Corp. (Field Poll),A/B,0.749283479,75
+Data Orbital,A/B,-0.952144797,75
+Los Angeles Times,A/B,0.86039051,75
+Christopher Newport University Wason Center for Civic Leadership,A/B,1.940670199,75
+Grove Insight,A/B,3.267557085,75
+Greenberg Quinlan Rosner/American Viewpoint,A/B,1.514303445,75
+RKM Research and Communications Inc.,A/B,-1.529564273,75
+National Research,A/B,-2.92908941,75
+Dittman Research,A/B,-1.25639878,75
+Elway Research,A/B,3.485729749,75
+RRH Elections,A/B,-3.953673429,75
+University of Connecticut,A/B,-0.651515152,75
+The Winston Group,A/B,0.666864664,75
+Opinion Dynamics,A/B,-1.669842082,75
+Elon University,A/B,0.781310906,75
+"Fabrizio, Lee & Associates",A/B,-1.474125562,75
+Angus Reid Global,A/B,0.770776991,75
+Florida Atlantic University,A/B,0.513749882,75
+Fairleigh Dickinson University,A/B,2.405770902,75
+Echelon Insights,A/B,-0.716627916,75
+National Journal,A/B,0.332696232,75
+Temple University Institute for Survey Research,A/B,0.711966886,75
+Abt Associates,A/B,-0.055023685,75
+Landmark Communications/Rosetta Stone Communications,A/B,0.509000047,75
+Michigan State University Institute for Public Policy and Social Research,A/B,-1.52342687,75
+Vox Populi Polling,A/B,-1.283359384,75
+Lake Research Partners,A/B,2.349007056,75
+KRC Research,A/B,2.465442885,75
+Princeton Survey Research Associates International,A/B,0.057588061,75
+Western New England University Polling Institute,A/B,2.019394173,75
+KAConsulting,A/B,-0.7114906,75
+Fleming & Associates,A/B,-0.231934732,75
+University of Cincinnati (Ohio Poll),A/B,-2.558033186,75
+Lake Research Partners/The Tarrance Group,A/B,-1.617113813,75
+University of Arkansas Department of Political Science,A/B,-5.787499841,75
+New England College Polling Center,A/B,-3.275668948,75
+SEA Polling & Strategic Design,A/B,0.035881924,75
+GfK Group,A/B,1.284653955,75
+Public Religion Research Institute,A/B,1.674285671,75
+Public Opinion Strategies/Hamilton Campaigns (Texas Credit Union League),A/B,0,75
+The New York Times/Siena College,A+,0.700506339,100
+Selzer & Co.,A+,-0.34349505,100
+Research & Polling Inc.,A+,0.632895517,100
+SurveyUSA,A+,-0.526229634,100
+Harris Insights & Analytics,B,0.533142785,60
+Rasmussen Reports,B,-1.271021364,60
+Civiqs,B,1.721856181,60
+Trafalgar Group,B,-4.142274375,60
+Data for Progress,B,-0.23419103,60
+Gravis Marketing/Kaplan Strategies,B,-0.067982334,60
+Remington Research Group,B,-1.542678673,60
+Dan Jones & Associates,B,-1.93718182,60
+InsiderAdvantage,B,-0.811770155,60
+Lucid,B,2.286737225,60
+Big Village,B-,0.362677765,50
+Research Co.,B-,0.267058386,50
+RMG Research,B-,0.255695339,50
+Morning Consult,B-,0.43459757,50
+Ipsos,B-,0.752007299,50
+We Ask America,B-,-1.611789049,50
+University of New Hampshire Survey Center,B-,2.413210551,50
+Zogby Analytics,B-,0.155389169,50
+Change Research,B-,0.899797331,50
+North Star Opinion Research,B/C,-3.718522034,45
+Clemson University,B/C,2.166666667,45
+Clarity Campaign Labs,B/C,1.531381095,45
+Magellan Strategies,B/C,-4.227932803,45
+Indiana University Public Opinion Laboratory,B/C,4.125,45
+Wirthlin Worldwide,B/C,-5.57795358,45
+Knowledge Networks,B/C,1.098985415,45
+Øptimus Analytics,B/C,-3.322843277,45
+Blum & Weprin Associates,B/C,0.567140844,45
+Belden Russonello,B/C,2.010256352,45
+Louis Harris & Associates,B/C,5.375,45
+Harper Polling,B/C,-0.739746257,45
+Pew Research Center,B/C,0.975371788,45
+University of Florida Bob Graham Center for Public Service,B/C,-0.147058824,45
+Gordon S. Black Corp.,B/C,-1.26984127,45
+Harstad Strategic Research,B/C,3.61400977,45
+Ohio State University,B/C,-5.8,45
+Wick,B/C,-1.994816816,45
+East Carolina University Center for Survey Research,B/C,0.060663862,45
+Polling Company/Global Strategy Group,B/C,-2.797727251,45
+University of Georgia School of Public and International Affairs,B/C,0.410932374,45
+GQR Research/Public Opinion Strategies,B/C,3.75,45
+Spry Strategies,B/C,-9.453224503,45
+RT Strategies,B/C,3.276898148,45
+Harvard University,B/C,1.583333333,45
+Victory Research,B/C,-1.353572241,45
+Glengariff Group,B/C,3.227590097,45
+Starboard Communications,B/C,-5.112361537,45
+GBAO,B/C,3.119994236,45
+Ward Research,B/C,4.183333333,45
+Saint Anselm College Survey Center,B/C,-1.000589242,45
+Ciruli Associates,B/C,-2.824392669,45
+Strategic National,B/C,-4.752777735,45
+Mellman Group,B/C,4.980172001,45
+St. Norbert College Strategic Research Institute,B/C,1.463745212,45
+Winthrop University Center for Public Opinion & Policy Research,B/C,-1.166666667,45
+Middle Tennessee State University,B/C,-6.125,45
+OH Predictive Insights,B/C,-0.822396229,45
+Strategies 360,B/C,0.228240762,45
+Franklin & Marshall College,B/C,1.737764484,45
+Pan Atlantic Research,B/C,1.376905109,45
+CVOTER,B/C,-0.367345677,45
+Yankelovich Partners Inc.,B/C,-1.869529302,45
+ROI Rocket,B/C,0,45
+Cardinal Point Analytics (CardinalGPS),B/C,-7.321529436,45
+Leger,B/C,-0.701290297,45
+Market Shares Corp.,B/C,-1.91854163,45
+Columbus Dispatch,B/C,2.699026488,45
+Edgewater Research/My People Vote,B/C,0.683332443,45
+University of South Alabama Polling Group,B/C,-0.822916667,45
+University of California Berkeley Institute of Governmental Studies,B/C,3.276666641,45
+"University of Nevada, Las Vegas Lee Business School",B/C,0.706250334,45
+OpinionWorks,B/C,3.666666667,45
+David Binder Research,B/C,0.659999847,45
+Market Research Institute Inc.,B/C,0.371111149,45
+RBI Strategies & Research,B/C,3.802380771,45
+DCCC Targeting and Analytics Department,B/C,5,45
+Thomas Partners Strategies/Øptimus,B/C,-3.205554538,45
+Ogden & Fry,B/C,-5.816668193,45
+Louisville Courier-Journal,B/C,-1.027777439,45
+Kiley & Company,B/C,7.015042792,45
+Riley Research Associates,B/C,-1.264285796,45
+BSP Research/Shaw & Company Research,B/C,2.67727271,45
+Praecones Analytica,B/C,-5.199742801,45
+DFM Research,B/C,3.872948676,45
+Blueprint Polling,B/C,-1.484523364,45
+BK Strategies,B/C,-2.861421981,45
+Iowa State University Center for Survey Statistics and Methodology,B/C,0,45
+McKeon & Associates,B/C,0.592857361,45
+Frederick Polls,B/C,-0.139460818,45
+John Zogby Strategies,B/C,-4.01689341,45
+El Nuevo Día/The Research Office,B/C,0,45
+Alabama State University,B/C,0,45
+Benenson Strategy Group,B/C,5.377061013,45
+University of Washington Center for Survey Research,B/C,3.35621775,45
+Latino Decisions,B/C,-2.489285469,45
+Maine People's Resource Center,B/C,-0.995833821,45
+Orion Strategies,B/C,6.492857125,45
+Tulchin Research,B/C,5.405614937,45
+Richard Day Research,B/C,-0.461781123,45
+University of New Orleans Survey Research Center,B/C,1.87888908,45
+GS Strategy Group,B/C,-5.806252956,45
+Keating Research,B/C,2.783593648,45
+IVR Polls,B/C,0,45
+Meeting Street Insights,B/C,1.280954818,45
+Keating Research/OnSight Public Affairs/Melanson,B/C,0.575396644,45
+MWR Strategies,B/C,-2.872318991,45
+Potomac Incorporated,B/C,1.314545504,45
+OnPoint,B/C,2.054282396,45
+MSR Group,B/C,1.333333333,45
+University of Massachusetts Department of Political Science,B/C,-0.833333333,45
+Impact Research,B/C,5.443703346,45
+WPA Intelligence,B/C,-5.277739723,45
+Master Image,B/C,0,45
+Douglas Fulmer & Associates,B/C,0,45
+Basswood Research,B/C,0,45
+Northern Arizona University Social Research Laboratory,B/C,-5.12962963,45
+CJ&N,B/C,0,45
+Missouri State University Center for Social Science and Public Policy Research,B/C,1.158334732,45
+Marshall Marketing,B/C,-1.328352508,45
+APC Research,B/C,0.40238117,45
+The Castleton Polling Institute,B/C,0,45
+Ragnar Research Partners,B/C,-2.324999809,45
+JMC Analytics,B/C,-1.712971274,45
+Financial Dynamics,B/C,-1.831966872,45
+CWS Research,B/C,-2.059999847,45
+Fabrizio Lee & Associates/Impact Research,B/C,-1.617884489,45
+Washington College,B/C,0,45
+MFour Mobile Research,B/C,5.083333333,45
+Google Consumer Surveys,B/C,-0.753912904,45
+American Viewpoint,B/C,-3.352430203,45
+OnMessage Inc.,B/C,-5.825301625,45
+Slingshot Strategies,B/C,3.809091395,45
+The Tyson Group,B/C,0.108508397,45
+Braun Research,B/C,2.750000318,45
+Dixie Strategies,B/C,-3.992251247,45
+Wiese Research Associates,B/C,6.705555386,45
+Merrill Poll,B/C,0,45
+RAND (American Life Panel),B/C,3.722394992,45
+Park Street Strategies,B/C,0,45
+Data Targeting,B/C,0,45
+NewsNation,B/C,-0.83307633,45
+Southern Media & Opinion Research,B/C,0.460476067,45
+Tufts University Public Opinion Lab,B/C,0.073183413,45
+Minneapolis Star Tribune,B/C,3.135463069,45
+Mason Strategies,B/C,-4.050000191,45
+1892 Polling,B/C,-3.911176682,45
+Ethridge & Associates LLC,B/C,-3.748809524,45
+Bendixen & Amandi International,B/C,3.181666629,45
+Baruch College Survey Research,B/C,0,45
+The Polling Company Inc./National Research Inc.,B/C,1.80611123,45
+University of Southern California Center for Economic and Social Research,B/C,1.532621325,45
+Personal Marketing Research,B/C,0,45
+Scripps Howard,B/C,-3.042857143,45
+Market Decisions Research,B/C,-0.4,45
+Forward Strategies,B/C,3.428571429,45
+Market Solutions Group,B/C,1.5,45
+Valley Research,B/C,3.237499714,45
+Voter/Consumer Research,B/C,-2.95335497,45
+Targeted Persuasion,B/C,0,45
+University of Houston Center for Public Policy,B/C,0,45
+Singularis Group,B/C,2,45
+Behavior Research Center (Rocky Mountain Poll),B/C,2.95,45
+DHM Research,B/C,0.380568119,45
+Franklin Pierce University Marlin Fitzwater Center for Communication,B/C,5.213579086,45
+Mercyhurst University Center for Applied Politics,B/C,0,45
+Odney,B/C,-8,45
+Diamond State Consulting Group,B/C,-5.400001526,45
+IMGE Insights,B/C,-0.539500046,45
+PSB Research,B/C,1.048611153,45
+Jim Meader (KELOLAND-TV),B/C,4.379166603,45
+University of Tennessee,B/C,-5.43999939,45
+Virginia Commonwealth University L. Douglas Wilder School of Government and Public Affairs,B/C,-0.748737883,45
+Reconnect Research/Probolsky Research,B/C,-1.21562469,45
+Richmond Times-Dispatch,B/C,2.411111111,45
+JMC Analytics/Bold Blue Campaigns,B/C,-6.84166654,45
+Manhattanville College,B/C,0.153535332,45
+Global Strategy Group/National Research (Philadelphia Inquirer),B/C,0.220312536,45
+Garin-Hart-Yang/Global Strategy Group,B/C,2.525806427,45
+War Room Logistics,B/C,0,45
+High Point University Survey Research Center,B/C,1.800787314,45
+Jorge Benítez,B/C,0,45
+Strategic Research Associates,B/C,0.119733362,45
+GreatBlue Research,B/C,-4.999999364,45
+African American Research Collaborative,B/C,0.420577049,45
+Crantford Research,B/C,9,45
+The Polling Company Inc.,B/C,-3.324883065,45
+Lincoln Institute,B/C,2.845551986,45
+Strategy Research,B/C,-1.999411639,45
+Big Ten,B/C,5.257562837,45
+Rivercity Polling,B/C,-11.25000095,45
+Aspen Media & Market Research,B/C,0,45
+Florida International University/Univision,B/C,-13,45
+New Mexico State University,B/C,0,45
+Myers Research & Strategic Services,B/C,3.4,45
+University of Wisconsin-Milwaukee Institute for Survey and Policy Research,B/C,7.166666667,45
+AYTM,B/C,0.372718039,45
+"Drake Research & Strategy, Inc.",B/C,3.560416667,45
+Quest Research Group,B/C,-0.766666667,45
+Thirty-Ninth Street Strategies,B/C,-2.366666158,45
+Purple Strategies,B/C,-0.075335528,45
+Clarus Research Group,B/C,2.230769231,45
+Frank N. Magid Associates Inc.,B/C,-0.04,45
+Morningside College Col. Bud Day Center for Civic Engagement,B/C,0,45
+Pasquines,B/C,0,45
+Canisius College,B/C,0,45
+Central Surveys Inc.,B/C,2.25263174,45
+ASA Marketing Group,B/C,0,45
+Triumph Campaigns,B/C,-5,45
+BIGresearch,B/C,-7.5,45
+West Chester University,B/C,2.304138218,45
+Cooper & Secrest,B/C,0,45
+Escalent,B/C,-4.64166673,45
+University of Wisconsin-Milwaukee Center for Urban Initiatives and Research,B/C,-4.25,45
+Probolsky Research,B/C,-5.579999924,45
+Analytical Group,B/C,-1.333333333,45
+Penta,B/C,1.770000076,45
+Dynamics Marketing,B/C,-7.5,45
+Vox Populi Communications,B/C,0,45
+Diversified Research Inc,B/C,0,45
+Neighborhood Research and Media,B/C,-7.229166667,45
+"Lauer, Lalley, Victoria",B/C,4,45
+Market Trends Pacific,B/C,2.5,45
+Cromer Group,B/C,-3.346666463,45
+Centre College,B/C,2.393920754,45
+Schoen Cooperman Research,B/C,-2.088709677,45
+Seven Letter Insight,B/C,2.659999657,45
+HighGround Inc.,B/C,-1.215220124,45
+NRECA Market Research,B/C,0,45
+Dartmouth College Nelson A. Rockefeller Center for Public Policy and the Social Sciences,B/C,0,45
+Wood Communications Group,B/C,3,45
+Liberty Opinion Research,B/C,0,45
+Pacific Market Research,B/C,-0.922499752,45
+Dynata,B/C,0,45
+"University of Nevada, Las Vegas Cannon Survey Center",B/C,0,45
+Wick Communications,B/C,4,45
+CallFire,B/C,-0.374552848,45
+Zimmerman & Associates/Marketing Intelligence,B/C,0.65259244,45
+Rossman Group,B/C,4.666666667,45
+Victoria Research & Consulting,B/C,17.5,45
+TargetSmart,B/C,1.663733114,45
+Iona University Political Science Department,B/C,-1.666666667,45
+QEV Analytics,B/C,0,45
+West Virginia Research Center,B/C,3.8,45
+Southeastern Louisiana University Social Science Research Center,B/C,1.247499969,45
+Public Strategies Inc.,B/C,0,45
+Becker Institute,B/C,0.069583352,45
+Rice University,B/C,-0.363636364,45
+Global Strategy Group,B/C,4.737850085,45
+MarblePort,B/C,-3.433333333,45
+The Florida Poll,B/C,0.551497638,45
+Independent Market Research,B/C,4.178571429,45
+TMR Research,B/C,6.666666667,45
+Old Dominion University,B/C,-1.106666565,45
+CrossTarget,B/C,-13.36923262,45
+Marketing Research Institute,B/C,-10.33333333,45
+University of Georgia Survey Research Center,B/C,-0.75,45
+Alloy Analytics,B/C,-0.95909084,45
+A&A Research,B/C,0,45
+Capital Survey Research Center,B/C,0.708333333,45
+Premise,B/C,2.459038588,45
+Cherry Communications,B/C,-3.252006073,45
+SmithJohnson Opinion Research,B/C,-15,45
+Illinois Wesleyan University Department of Political Science,B/C,-5.873611132,45
+Decision Forecasting,B/C,0.71954548,45
+Tulsa Surveys,B/C,0,45
+Constituent Dynamics,B/C,0,45
+Moore Information Group,B/C,-4.438497225,45
+TeleResearch Corporation,B/C,0,45
+Feldman Group,B/C,0.688889398,45
+Multi-Quest International,B/C,0.551851767,45
+Southern Research Group,B/C,5.5,45
+Minnesota State University Moorhead Public Affairs Institute,B/C,0,45
+Great Lakes Strategies Group,B/C,-10,45
+Victory Insights,B/C,-2.158729638,45
+Harper Polling/Clarity Campaign Labs,B/C,4.75,45
+"California State University, Bakersfield",B/C,-14,45
+Sky Research,B/C,-4.632780075,45
+University of Southern California Schwarzenegger Institute for State and Global Policy,B/C,7.369999949,45
+Global Strategy Group/GBAO (Navigator Research),B/C,1.833226306,45
+University of Illinois at Chicago,B/C,-5.111111111,45
+Detroit Free Press,B/C,2,45
+Southern Opinion Research,B/C,4.166666667,45
+Howey Politics/DePauw University,B/C,1.297258237,45
+Kimball Political Consulting,B/C,-2.414999644,45
+University of Wisconsin Survey Center,B/C,7.132864309,45
+Redfield & Wilton Strategies,B/C,2.593688636,45
+Opinion Consultants,B/C,-5.44166673,45
+University of North Carolina School of Journalism and Mass Communication,B/C,1.299999237,45
+Montana State University Billings Mountain States Poll,B/C,2.436363636,45
+Zata3,B/C,0,45
+GaPundit.com,B/C,3.027981217,45
+Arthur J. Finkelstein & Associates,B/C,0,45
+Baselice & Associates,B/C,8.75,45
+MarketAide Services Inc.,B/C,9.5,45
+Y2 Analytics,B/C,-2.630945698,45
+Bannon Communications Research,B/C,8.333333333,45
+New Frontier Strategy,B/C,0,45
+Clout Research,B/C,-4.579376335,45
+Forman Center,B/C,17.14285714,45
+SMS Research & Marketing Services,B/C,-1,45
+Auburn University at Montgomery Department of Political Science and Public Administration,B/C,0.244288526,45
+Abacus Associates,B/C,6.5,45
+Baydoun Consulting,B/C,-6.805556222,45
+20/20 Insight,B/C,3.179270583,45
+Lester & Associates,B/C,0,45
+SocialSphere,B/C,-6.424999873,45
+Zia Poll,B/C,-5.332124996,45
+PSI,B/C,-4,45
+Hays Research Group,B/C,3.792062729,45
+Gazette Communications,B/C,4.749999428,45
+Jeffrey Stonecash,B/C,-16.66666667,45
+Stetson University Center for Public Opinion Research,B/C,1.546428353,45
+Ed Renwick/Loyola University New Orleans,B/C,4.139629642,45
+Consumer Logic,B/C,10.05555556,45
+Hoffman Research Group,B/C,-2.174445216,45
+Patinkin Research Strategies,B/C,3.809115358,45
+Datamar Analytics,B/C,-3.303793059,45
+Glover Park Group,B/C,-7.25,45
+Beacon Research,B/C,0,45
+Neighbor,B/C,-14,45
+Cometrends,B/C,3.760322448,45
+Rainmaker Media Group,B/C,7.75,45
+EMC Research,B/C,4.028515645,45
+VCreek/AMG,B/C,0.730000305,45
+Open Model Project,B/C,-5.46562469,45
+Lycoming College Polling Institute,B/C,5.666666667,45
+The Kitchens Group,B/C,12.5,45
+Lauer Johnson Research,B/C,17,45
+Saguaro Strategies,B/C,3.966666667,45
+University of Colorado Boulder American Politics Research Lab,B/C,7.307555601,45
+University of Alabama at Birmingham,B/C,-6,45
+Ohio University,B/C,8.189278029,45
+Patriot Polling,B/C,-3.338035209,45
+"Normington, Petts & Associates",B/C,3.57665346,45
+ccAdvertising,B/C,-4.3317292,45
+Univision/Latino Decisions/North Star Opinion Research,B/C,1.408735361,45
+Bold Decision,B/C,8.436364607,45
+brilliant corners Research & Strategies,B/C,4.292500019,45
+RMS Research,B/C,-5.8,45
+Hellenthal & Associates,B/C,0.605554157,45
+Data West Polling,B/C,7.5,45
+Hill Research Consultants,B/C,-2.734782609,45
+WCIA-TV,B/C,-8.76984127,45
+Nelson Research,B/C,-4.933334986,45
+Hickman Analytics,B/C,7.666666667,45
+Gonzales Research & Marketing Strategies Inc.,B/C,-2.362963217,45
+Arizona State University Morrison Institute for Public Policy,B/C,6.070740728,45
+The Justice Collaborative Institute,B/C,3.560256513,45
+Phillips Academy,B/C,-1.06292855,45
+Hendrix College,B/C,-0.546590967,45
+University of Texas at Tyler Center for Opinion Research,B/C,0.744465827,45
+J.L. Partners,B/C,3.801195518,45
+Opinium,B/C,3.032210157,45
+Rutgers University Eagleton Center for Public Interest Polling,B/C,1.448960738,45
+Colby College,B/C,4.139999453,45
+Cole Hargrave Snodgrass & Associates,B/C,-2.175925926,45
+GCR & Associates,B/C,0,45
+East Tennessee State University Applied Social Research Laboratory,B/C,3.928571701,45
+Concord Public Opinion Partners,B/C,0,45
+Global Marketing Research Services,B/C,5.781827824,45
+Brandwatch Qriously,B/C,2.809999864,45
+Roanoke College Institute for Policy and Opinion Research,B/C,1.30458653,45
+Victory Enterprises,B/C,0,45
+Loras College Public Opinion Survey Center,B/C,-0.592963275,45
+Bainbridge Media Group,B/C,0,45
+Western Kentucky University Social Science Research Center,B/C,-1.080555333,45
+Market Research Insight,B/C,-0.609652115,45
+Schapiro Group,B/C,0,45
+Millersville University Center for Politics and Public Affairs,B/C,-6.047060591,45
+Hampton University Center for Public Policy,B/C,-6.833550406,45
+Massie & Associates,B/C,0,45
+Marketing Resource Group (MRG),B/C,1.58896912,45
+Greg Smith & Associates,B/C,6.333333333,45
+University of Iowa Hawkeye Poll Cooperative,B/C,-2.789999199,45
+BWD Global,B/C,-5.299999237,45
+RABA Research,B/C,3.496410337,45
+Citizen Data,B/C,2.859038765,45
+DeSales University Kamran Afshar Data Analytics Center,B/C,10.80000305,45
+Kiaer Research,B/C,5.807156682,45
+Bluegrass Community and Technical College,B/C,0.624998569,45
+Craciun Research Group,B/C,11.25,45
+Digital Research,B/C,-2.4431373,45
+Marketing Workshop,B/C,2.008333333,45
+Repass,B/C,-1.599999746,45
+Momentum Analysis,B/C,3.222222222,45
+St. Cloud State University,B/C,4.246960784,45
+TargetPoint,B/C,0,45
+Baldwin Wallace University Community Research Institute,B/C,5.056667328,45
+Meredith College,B/C,4.027017807,45
+MRG Research,B/C,-3.234717324,45
+Glascock Group,B/C,20,45
+Elucd,B/C,0,45
+Tomahawk Strategies,B/C,7.514283861,45
+Carroll Strategies,B/C,-1.651001485,45
+Dane & Associates,B/C,-10.60000038,45
+GOP Calls,B/C,0,45
+CPEC,B/C,0,45
+Amber Integrated,B/C,-0.230487982,45
+Riggs Research Services,B/C,29,45
+Thomas Partners Strategies,B/C,-8.315000534,45
+University of Minnesota Hubert H. Humphrey School of Public Affairs,B/C,3.045461609,45
+Public Opinion Strategies,B+,-4.142819186,70
+YouGov,B+,0.394259094,70
+Susquehanna Polling & Research Inc.,B+,-1.154710381,70
+Tarrance Group,B+,-5.378674343,70
+Hart Research Associates/Public Opinion Strategies,B+,0.618906957,70
+Gallup,B+,-1.688782956,70
+GQR,B+,3.11406031,70
+Garin-Hart-Yang Research Group,B+,4.275848288,70
+St. Pete Polls,B+,-1.277124746,70
+EPIC-MRA,B+,0.568154744,70
+co/efficient,B+,-2.376171049,70
+Targoz Market Research,C,1.036022948,30
+SoonerPoll.com,C,3.165624516,30
+SurveyMonkey,C,1.833625108,30
+Swayable,C,0.817913137,30
+Mitchell Research & Communications,C-,-0.319199766,20
+Target Insyght,C/D,-3.664907135,15
+Saint Leo University Polling Institute,C/D,6.599983633,15
+Center Street PAC,C/D,10.16590902,15
+Point Blank Political,C/D,0,15
+"Island Analytics & Marketing, LLC",C/D,0,15
+FM3 Research,C/D,6.893962115,15
+University of Wyoming Survey & Analysis Center,C/D,5,15
+McLaughlin & Associates,C/D,-4.939213039,15
+Triton Polling & Research,C/D,8.521427972,15
+The Political Matrix/The Listener Group,C/D,0.990993594,15
+Opinion Research Associates,C/D,6.418745408,15
+Brown University A. Alfred Taubman Center for American Politics and Policy,C/D,-0.175000509,15
+Brigham Young University Center for the Study of Elections and Democracy,C/D,16.47500038,15
+Indiana University-Purdue University Fort Wayne Mike Downs Center for Indiana Politics,C/D,0,15
+"Long Island University Steven S. Hornstein Center for Policy, Polling, and Analysis",C/D,11.67013059,15
+Nielson Brothers Polling,C/D,8.833333333,15
+Ascend Action,C/D,4.727778329,15
+Jayhawk Consulting Services,C/D,10.89999771,15
+Fort Hays State University Docking Institute of Public Affairs,C/D,-27.66666667,15
+American Research Group,C+,-1.153593759,40
+SSRS,C+,2.493526159,40
+Strategic Vision LLC,F,-2.17332917,10
+Pharos Research Group,F,0.86228669,10
+Research 2000,F,1.191346344,10
+Rethink Priorities,F,-0.490371269,10
+Overtime Politics,F,0,10
+Blumenthal Research Daily,F,-3.291666667,10
+Big Data Poll,F,-4.774735852,10
+CSP Polling,F,-2.554444631,10
+KG Polling,F,0.5,10
+OurProgress (The Progress Campaign),F,0,10
+TCJ Research,F,-3.423201761,10
